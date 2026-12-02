@@ -1,0 +1,7 @@
+Test_ID,Title,Test_Type,Group_1,n1,Mean_1,SD_1,Group_2,n2,Mean_2,SD_2,Mean_Diff,CI_95_Low,CI_95_High,t_statistic,df_welch,p_value,Cohens_d,MannWhitney_p,Significant_at_0.05,Conclusion
+H-T1,Repeat vs. One-Time Buyer Order Value,Welch's Two-Sample T-Test,Repeat Buyer,105,154036.21,122959.44,One-Time Buyer,895,137682.28,112964.38,16353.93,-8541.93,41249.79,1.3,125.47,0.195975,0.1434,0.228176,False,Fail to Reject H0
+H-T2,Q4-2025 vs. Q3-2025 Order Value,Welch's Two-Sample T-Test,Q4-2025,259,144511.43,114119.75,Q3-2025,237,128162.85,111537.81,16348.59,-3570.19,36267.37,1.6126,491.85,0.107466,0.1448,0.072259,False,Fail to Reject H0
+H-T3,Weekday vs. Weekend Order Value,Welch's Two-Sample T-Test,Weekday,712,141893.71,114380.54,Weekend,288,133233.06,113365.9,8660.65,-6931.24,24252.54,1.0911,535.37,0.2757,0.0759,0.224508,False,Fail to Reject H0
+H-T4,Electronics vs. Non-Electronics Order Value,Welch's Two-Sample T-Test,Electronics,354,143442.32,117601.79,Non-Electronics,646,137183.99,112165.38,6258.33,-8764.16,21280.82,0.8179,697.76,0.413674,0.0548,0.514281,False,Fail to Reject H0
+H-T5,Tier-1 Metro vs. Tier-2 City Order Value,Welch's Two-Sample T-Test,Tier-1 Metro,735,141757.82,116009.92,Tier-2,252,133598.52,106283.1,8159.3,-7454.38,23772.98,1.0269,471.06,0.305011,0.0718,0.56303,False,Fail to Reject H0
+H-T6,"National AOV vs. ₹125,000 Executive Benchmark",One-Sample T-Test,All Orders,1000,139399.44,114100.05,"Benchmark (125,000)",0,125000.0,0.0,14399.44,7319.0,21479.88,3.9908,999.0,7.1e-05,0.1262,,True,Reject H0

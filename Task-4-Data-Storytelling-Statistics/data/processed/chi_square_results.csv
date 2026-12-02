@@ -1,0 +1,6 @@
+Test_ID,Title,Var_1,Var_2,Sample_Size,Table_Shape,Chi2_Statistic,DOF,p_value,Cramers_V,Min_Expected_Freq,Pct_Cells_GE_5,Assumption_Met,Significant_at_0.05,Conclusion
+H-C1,Gender vs. Product Category,Gender,Category,1000,2x5,9.0936,4,0.058802,0.0954,74.82,100.0,True,False,Fail to Reject H0 (Independent)
+H-C2,City Tier vs. Product Category (Known),City_Tier,Category,987,2x5,2.2436,4,0.691055,0.0477,38.81,100.0,True,False,Fail to Reject H0 (Independent)
+H-C3,Age Group vs. Product Category,Age_Group,Category,1000,5x5,10.5361,16,0.837174,0.0513,24.17,100.0,True,False,Fail to Reject H0 (Independent)
+H-C4,Quarter (2025) vs. Sales Tier,Quarter,Sales_Tier,995,4x4,7.9443,9,0.539772,0.0516,25.72,100.0,True,False,Fail to Reject H0 (Independent)
+H-C5,Customer Loyalty Type vs. Sales Tier,Customer_Type,Sales_Tier,1000,2x4,2.2107,3,0.52984,0.047,11.45,100.0,True,False,Fail to Reject H0 (Independent)

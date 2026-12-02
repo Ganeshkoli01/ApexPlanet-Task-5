@@ -1,0 +1,13 @@
+Column,Dtype,Total_Rows,Non_Null_Count,Missing_Count,Missing_Pct,Unique_Count,Min_Value,Max_Value,Mean_Value,Sample_Values,Quality_Note
+Order_ID,object,1000,1000,0,0.0,992,ORD100002,ORD101001,,"ORD100002, ORD100003, ORD100004",Reused Order_ID (8 extra rows; ORD100050 x9)
+Order_Date,object,1000,1000,0,0.0,342,2025-01-01,2026-01-01,,"2025-02-25, 2025-10-14, 2025-05-13",Stored as object; parse to datetime64[ns]
+Customer_ID,object,1000,1000,0,0.0,947,CUST1004,CUST9994,,"CUST5529, CUST3127, CUST8887",OK
+Customer_Name,object,1000,1000,0,0.0,425,Customer_1,Customer_99,,"Customer_227, Customer_182, Customer_487",Non-unique label (many-to-many with Customer_ID)
+Age,float64,1000,980,20,2.0,48,18.0,65.0,41.36,"30.0, 63.0, 62.0",20 missing values (2.0%)
+Gender,object,1000,1000,0,0.0,2,Female,Male,,"Female, Male",OK
+City,object,1000,987,13,1.3,8,Bengaluru,Pune,,"Bengaluru, Kolkata, Hyderabad",13 missing values (1.3%)
+Product,object,1000,1000,0,0.0,6,Book,Shoes,,"Rice, Book, Mobile",OK
+Category,object,1000,1000,0,0.0,5,Education,Grocery,,"Grocery, Education, Electronics",OK
+Quantity,int64,1000,1000,0,0.0,10,1.0,10.0,5.43,"7, 5, 8",OK
+Unit_Price,float64,1000,1000,0,0.0,1000,145.78,49997.53,25486.78,"2829.77, 27906.16, 37491.06",OK
+Total_Sales,float64,1000,1000,0,0.0,1000,437.34,493677.5,139399.44,"19808.39, 139530.8, 299928.48",OK

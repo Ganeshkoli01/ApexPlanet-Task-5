@@ -1,0 +1,6 @@
+KPI_Name,Value,Formatted_Value,Formula,Business_Definition
+Total Revenue,139399439.65,"₹139,399,439.65",SUM(Total_Sales),Total gross sales value generated across all completed orders.
+Average Order Value (AOV),139399.44,"₹139,399.44",SUM(Total_Sales) / COUNT_DISTINCT(Order_ID),Average revenue earned per unique order.
+Repeat Customer Rate (Retention Proxy),5.49,5.49%,(COUNT(Customer_ID with >= 2 orders) / COUNT_DISTINCT(Customer_ID)) * 100,Share of unique customers who returned to place at least a second order.
+Average Revenue Per Customer (ARPC),147201.1,"₹147,201.10",SUM(Total_Sales) / COUNT_DISTINCT(Customer_ID),Average cumulative gross revenue generated per unique customer.
+Average Basket Size (Units / Order),5.43,5.43,SUM(Quantity) / COUNT_DISTINCT(Order_ID),Average number of product units purchased in a single order.

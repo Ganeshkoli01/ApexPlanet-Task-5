@@ -1,0 +1,2 @@
+Label,Control_n,Control_Conversions,Control_Rate_Pct,Control_95CI,Treatment_n,Treatment_Conversions,Treatment_Rate_Pct,Treatment_95CI,Lift_Pct_Points,Lift_95CI_PP,Z_Statistic,p_value,Significant_at_0.05
+SIMULATED DEMONSTRATION (Not Historical Data),500,22,4.4,"[2.92%, 6.57%]",500,63,12.6,"[9.97%, 15.80%]",8.2,"[4.78 pp, 11.62 pp]",4.649,3e-06,True

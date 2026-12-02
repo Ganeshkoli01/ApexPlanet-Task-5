@@ -1,0 +1,6 @@
+Test_ID,Comparison,n1,n2,Observed_Cohens_d,Achieved_Power,Type_II_Beta,Req_n_Per_Group_80pct_Obs_d,Req_n_Per_Group_80pct_d030
+H-T1,Repeat vs. One-Time Buyer Order Value,105,895,0.1434,0.2843,0.7157,765,176
+H-T2,Q4-2025 vs. Q3-2025 Order Value,259,237,0.1448,0.3625,0.6375,750,176
+H-T3,Weekday vs. Weekend Order Value,712,288,0.0759,0.1922,0.8078,2726,176
+H-T4,Electronics vs. Non-Electronics Order Value,354,646,0.0548,0.1315,0.8685,5229,176
+H-T5,Tier-1 Metro vs. Tier-2 City Order Value,735,252,0.0718,0.1658,0.8342,3046,176
